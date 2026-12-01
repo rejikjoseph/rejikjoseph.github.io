@@ -20,7 +20,7 @@ author_profile: false
     </div>
   </div>
   <div class="person">
-    <span class="person-photo initials" aria-hidden="true">PS</span>
+    <img class="person-photo" src="/images/people/phalguni-sachdeva.jpg" alt="Phalguni Sachdeva" loading="lazy">
     <div class="person-body">
       <p class="person-name">Phalguni Sachdeva</p>
       <p class="person-topic">Area: International trade and investment</p>
