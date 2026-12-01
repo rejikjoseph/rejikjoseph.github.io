@@ -76,8 +76,8 @@ author_profile: false
     <p class="person-role">Former Professor, Jawaharlal Nehru University (JNU)</p>
   </div>
   <div class="coauthor">
-    <img class="person-photo" src="/images/people/byungyul-park.jpg" alt="Byungyul Park" loading="lazy">
-    <p class="person-name">Byungyul Park</p>
+    <a href="https://www.linkedin.com/in/byungyul-park-9a3484305/"><img class="person-photo" src="/images/people/byungyul-park.jpg" alt="Byungyul Park" loading="lazy"></a>
+    <p class="person-name"><a href="https://www.linkedin.com/in/byungyul-park-9a3484305/">Byungyul Park</a></p>
     <p class="person-role">Research Fellow, Korea Institute for Industrial Economics and Trade (KIET)</p>
   </div>
   <div class="coauthor">
@@ -86,12 +86,12 @@ author_profile: false
     <p class="person-role">Director, ISID, and Member, Monetary Policy Committee, Reserve Bank of India (RBI)</p>
   </div>
   <div class="coauthor">
-    <span class="person-photo initials" aria-hidden="true">PS</span>
-    <p class="person-name">Pallavi Singh</p>
+    <a href="https://www.linkedin.com/in/pallavijnu/"><img class="person-photo" src="/images/people/pallavi-singh.jpg" alt="Pallavi Singh" loading="lazy"></a>
+    <p class="person-name"><a href="https://www.linkedin.com/in/pallavijnu/">Pallavi Singh</a></p>
     <p class="person-role">CEO &amp; Co-Founder, MedWings Healthcare</p>
   </div>
   <div class="coauthor">
-    <a href="https://isid.org.in/faculty/dr-ramaa-arun-kumar/" aria-hidden="true" tabindex="-1"><span class="person-photo initials">RK</span></a>
+    <a href="https://isid.org.in/faculty/dr-ramaa-arun-kumar/"><img class="person-photo" src="/images/people/ramaa-arun-kumar.jpg" alt="Ramaa Arun Kumar" loading="lazy"></a>
     <p class="person-name"><a href="https://isid.org.in/faculty/dr-ramaa-arun-kumar/">Ramaa Arun Kumar</a></p>
     <p class="person-role">Assistant Professor, ISID</p>
   </div>

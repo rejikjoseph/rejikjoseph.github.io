@@ -346,7 +346,7 @@ html[data-theme="dark"] { --rj-bar: #2a0c2e; --rj-bar-fg: #f1e9f2; --rj-bar-acce
   border-radius: 6px; box-shadow: 0 1px 4px rgba(30, 20, 40, 0.06); transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 .coauthor:hover { box-shadow: var(--rj-shadow-hover); transform: translateY(-1px); }
-.coauthor .person-photo { width: 96px; height: 96px; margin: 0 auto 0.6em; }
+.coauthor .person-photo { width: 96px; height: 96px; margin: 0 auto 10px; }
 .coauthor a { text-decoration: none; }
 .coauthor .person-name { font-size: 0.95rem; }
 @media (max-width: 900px) { .coauthor-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
