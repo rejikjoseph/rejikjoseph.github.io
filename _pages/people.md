@@ -106,14 +106,14 @@ author_profile: false
     <p class="person-role">Vice Chancellor, Nalanda University</p>
   </div>
   <div class="coauthor">
-    <span class="person-photo initials" aria-hidden="true">SP</span>
-    <p class="person-name">Shashank Priya</p>
+    <a href="https://sail.co.in/en/shri-shashank-priya-profile"><img class="person-photo" src="/images/people/shashank-priya.jpg" alt="Shashank Priya" loading="lazy"></a>
+    <p class="person-name"><a href="https://sail.co.in/en/shri-shashank-priya-profile">Shashank Priya</a></p>
     <p class="person-role">Ministry of Commerce and Industry, Government of India</p>
   </div>
   <div class="coauthor">
-    <span class="person-photo initials" aria-hidden="true">TJ</span>
-    <p class="person-name">T.C. James</p>
-    <p class="person-role">Former Faculty Member, Research and Information System for Developing Countries (RIS), New Delhi</p>
+    <a href="https://ris.academia.edu/JamesThanickan"><img class="person-photo" src="/images/people/tc-james.jpg" alt="T.C. James" loading="lazy"></a>
+    <p class="person-name"><a href="https://ris.academia.edu/JamesThanickan">T.C. James</a></p>
+    <p class="person-role">Former Professor, Research and Information System for Developing Countries (RIS)</p>
   </div>
   <div class="coauthor">
     <a href="https://www.essex.ac.uk/people/ARUNT05805/Thankom-Arun"><img class="person-photo" src="/images/people/thankom-arun.jpg" alt="Thankom Arun" loading="lazy"></a>
