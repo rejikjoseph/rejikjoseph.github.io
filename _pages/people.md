@@ -32,7 +32,7 @@ author_profile: false
 <p class="people-sub">Awarded</p>
 <div class="people-list">
   <div class="person">
-    <span class="person-photo initials" aria-hidden="true">SJ</span>
+    <img class="person-photo" src="/images/people/shobhit-kumar-jain.jpg" alt="Shobhit Kumar Jain" loading="lazy">
     <div class="person-body">
       <p class="person-name">Shobhit Kumar Jain</p>
       <p class="person-topic">Evolution of Development Partnerships: A Study of India’s Development Partnerships in South Asia</p>
